@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Backup Audit</title>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="motion.css">
+<script src="app.js" defer></script><script src="motion.js" defer></script></head>
+<body><main><header><h1>Backup Audit</h1><p>Run the Python tool with sample data and inspect the results.</p></header>
+<section id="backup">
+<div><h2>Backup Audit</h2><p>Compare a sample restore with the original directory using SHA-256 hashes.</p><form data-tool="backup"><label>Restore<select name="sample"><option value="changed">Restore with differences</option><option value="same">Exact restore</option></select></label><button>Compare restore</button></form></div>
+<div class="result" aria-label="Backup comparison" aria-live="polite">Compare a restore to see the file differences.</div>
+</section>
+</main></body></html>
