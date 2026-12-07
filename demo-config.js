@@ -1,0 +1,1 @@
+self.demoConfig = {"tool": "backup", "files": ["browser_demo.py", "audit.py", "original/agenda.txt", "original/notes.txt", "original/old.txt", "restored/agenda.txt", "restored/new.txt", "restored/notes.txt"], "packages": []};

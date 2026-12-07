@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Compare a sample backup with its original directory and see which files changed."><title>Backup Audit | Live demo</title>
+<link rel="stylesheet" href="demo.css"><link rel="stylesheet" href="motion.css">
+<script src="demo.js" defer></script><script src="motion.js" defer></script></head>
+<body class="backup"><a class="skip" href="#content">Skip to content</a>
+<header class="topbar"><div class="shell"><a class="brand" href="./"><span aria-hidden="true">B</span>Backup Audit</a>
+<nav aria-label="Project links"><a href="https://feronic77.github.io/project-demos/">All demos</a><a href="https://github.com/Feronic77/backup-audit">Source</a></nav></div></header>
+<main class="shell" id="content">
+<section class="hero"><div><p class="eyebrow">File integrity</p><h1>Restore verification</h1><p>Compare a sample backup with its original directory and see which files changed.</p></div><p class="runtime" id="runtime-status" role="status">Starting Python</p></section>
+<div class="workspace">
+<section class="surface input-panel"><h2>Sample input</h2><p class="hint">Compare the altered restore first, then choose Exact restore to see a clean verification.</p>
+<form data-tool="backup"><label for="sample">Sample restore</label><select id="sample" name="sample"><option value="changed">Restore with differences</option><option value="same">Exact restore</option></select><div class="actions"><button type="submit">Compare files</button><button type="reset" class="quiet">Reset sample</button></div></form></section>
+<section class="surface result-panel"><h2>Results</h2><p class="hint">Results are calculated in your browser.</p><div class="result" aria-live="polite" aria-busy="true">Starting Python in your browser…</div></section>
+</div>
+<footer>Python runs locally in this page. These demos use sample records.</footer>
+</main></body></html>
